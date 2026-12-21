@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "zealothunter",
+  "version": "1.0.0",
+  "name": "ZealotHunter",
+  "description": "Pathfinding-Jagd auf Zealots / Special Zealots (eigener Server).",
+  "environment": "client",
+  "entrypoints": { "client": ["de.example.zealothunter.ZealotHunterClient"] },
+  "depends": { "fabricloader": ">=0.20.1", "minecraft": "~26.4", "java": ">=25", "fabric-api": "*" }
+}
